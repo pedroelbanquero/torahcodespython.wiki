@@ -24,7 +24,7 @@ Clone Torah Bible Codes repository and go to the folder .
 
 `conversions> searchnumber 33`
 
-### Search anything, converto to gematria and search in Torah Bible Codes with ELS
+### Search anything, conver to gematria and search in Torah Bible Codes with ELS
 
 
 ### Search in database
